@@ -209,7 +209,10 @@ export default function App() {
                       <h3 className="mt-3 text-pretty text-[13px] font-medium leading-snug underline-offset-4 group-hover:underline">
                         {book.title}
                       </h3>
-                      <p className="mt-1 text-xs text-muted-foreground">{book.publisher}</p>
+                      <p className="mt-1 text-xs text-muted-foreground">
+                        {book.publisher}
+                        {book.year && ` · ${book.year}`}
+                      </p>
                     </a>
                   </li>
                 ))}
